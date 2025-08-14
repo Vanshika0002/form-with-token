@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contanier">
+        <h3>Login & Signup</h3>
+        <!-- Signup form -->
+        <div id="contanier_1">
+            <h3>Signup</h3>
+            <input id="signupname" type="name" placeholder="Name.." />
+            <input id="signupemail" type="email" placeholder="email..."/>
+            <input id="signuppassword" type="password" placeholder="password.." />
+            <button id="btn" onclick="signup()">Signup</button>
+            <div class="toggle" onclick="toggleform()">alerady you have an account? Login</div>
+        </div>
+
+
+        <!-- login form -->
+        <div id="contanier_2">
+            <h3>Login</h3>
+            <input id="loginpname" type="name" placeholder="Name.." />
+            <input id="loginemail" type="email" placeholder="email..."/>
+            <input id="loginpassword" type="password" placeholder="password.." />
+            <button id="btn" onclick="login()">Login</button>
+            <div class="toggle" onclick="toggleform()">Don't have an account? Sign Up</div>
+        </div>
+
+
+        <!-- Welcome page -->
+        <div id="contanier_3">
+            <div id="welcomePage">
+                <h2>Welcome, <span id="welcomeUser"></span>!</h2>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
